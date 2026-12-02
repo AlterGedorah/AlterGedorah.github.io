@@ -548,7 +548,6 @@
                 <h4 class="m-0">Activities</h4>
               </div>
             </div>
-
             <div class="col-12 mb-3">
               <div
                 id="projectCarousel"
@@ -557,84 +556,7 @@
               >
                 <div class="carousel-inner">
                   <div class="carousel-item active">
-                    <div class="row g-4">
-                      <div class="col-12 col-md-4">
-                        <div class="proj-card h-100">
-                          <div class="proj-card-img">
-                            <img
-                              src="../images/bentoact1.png"
-                              class="modal-img-trigger w-100 h-100 object-fit-cover"
-                              alt="Bento Layout"
-                            />
-                          </div>
-                          <div class="proj-card-body">
-                            <h5 class="proj-card-title">Bento</h5>
-                            <p class="proj-card-desc">
-                              A fan website for the film Project Hail Mary,
-                              applying Bootstrap and the Bento layout.
-                            </p>
-                            <div class="proj-card-footer">
-                              <a
-                                href="https://altergedorah.github.io/web-development/A01/"
-                                target="_blank"
-                                class="proj-btn"
-                                >View</a
-                              >
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-12 col-md-4">
-                        <div class="proj-card h-100">
-                          <div class="proj-card-img">
-                            <img
-                              src="../images/act2.png"
-                              class="modal-img-trigger w-100 h-100 object-fit-cover"
-                              alt="Bento Layout"
-                            />
-                          </div>
-                          <div class="proj-card-body">
-                            <h5 class="proj-card-title">Slam Dunk!</h5>
-                            <p class="proj-card-desc">
-                              A fan website for the series Slam Dunk!,
-                              applying Bootstrap and the local API.
-                            </p>
-                            <div class="proj-card-footer">
-                              <a
-                                href="https://altergedorah.github.io/web-development/A02/"
-                                target="_blank"
-                                class="proj-btn"
-                                >View</a
-                              >
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-12 col-md-4">
-                        <div class="proj-card h-100">
-                          <div class="proj-card-img">
-                            <img
-                              src="../images/mdPic.png"
-                              class="modal-img-trigger w-100 h-100 object-fit-cover"
-                              alt="Bento Layout"
-                            />
-                          </div>
-                          <div class="proj-card-body">
-                            <h5 class="proj-card-title">Mars Lente</h5>
-                            <p class="proj-card-desc">
-                              An implementation of the Nebulum API for the Mars Rovers photos.
-                            </p>
-                            <div class="proj-card-footer">
-                              <a
-                                href="https://altergedorah.github.io/web-development/midterms/"
-                                target="_blank"
-                                class="proj-btn"
-                                >View</a
-                              >
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                    <div class="row g-4" id="parent">
                     </div>
                   </div>
                 </div>
@@ -752,20 +674,7 @@
       </svg>
     </button>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-      const imgModal = new bootstrap.Modal("#imageModal");
-      document.querySelectorAll(".modal-img-trigger").forEach((img) => {
-        img.style.cursor = "zoom-in";
-        img.onclick = () => {
-          document.getElementById("modalImage").src = img.src;
-          imgModal.show();
-        };
-      });
-      document.getElementById("toggle-btn").onclick = () => {
-        const nav = document.getElementById("side-nav");
-        nav.classList.toggle("d-flex");
-        nav.classList.toggle("d-none");
-      };
+    <script src="assets/script.js">
     </script>
   </body>
 </html>
